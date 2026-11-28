@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experiences | Zada Tours</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="one">
+    <p class="two">Zada Tours</p>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">Our Story</a>
+      <a href="destinations.html" aria-current="page">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <button type="button" class="three" id="modeButton">Dark/Light</button>
+    </nav>
+  </div>
+
+  <header class="four">
+    <div class="five">
+      <p class="seven">EXPLORE THE BEAUTY OF LESOTHO</p>
+      <h1>Experience the magic of the Mountain Kingdom</h1>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="experiencesHeading">
+      <div class="twelve">
+        <div>
+          <p class="eight">ACTIVITIES TO ENJOY</p>
+          <h2 id="experiencesHeading">Places worth discovering</h2>
+          <p>
+            Explore amazing destinations and experience our culture. From outdoor adventures to peaceful cultural activities, there's always something special to enjoy. Discover local traditions and create memories that will last a lifetime. Whether you are looking for adventure, relaxation or a chance to explore new places, Lesotho has something for everyone.
+          </p>
+        </div>
+
+        <form class="thirteen" id="searchForm">
+          <input
+            type="search"
+            id="searchInput"
+            class="form-control"
+            placeholder="Search experiences..."
+            aria-label="Search experiences">
+          <button type="submit" class="btn fourteen">Search</button>
+        </form>
+      </div>
+
+      <div class="fifteen" id="filterRow" aria-label="Filter experiences">
+        <button type="button" class="active" data-filter="all">All places</button>
+      </div>
+
+      <p id="resultMessage" aria-live="polite"></p>
+
+      <div class="row g-4" id="experienceList">
+        <div class="col-md-6 col-lg-4 water">
+          <article class="card eleven">
+            <img src="sj.jpg" alt="Horse Riding">
+            <div class="card-body">
+              <h3>Horse Riding</h3>
+              <p>Explore the beauty of Lesotho's mountains and rural villages on horseback.</p>
+              <p class="sixteen">From M300 per person</p>
+              <button type="button" class="btn fourteen" data-name="Horse Riding" data-price="150">Add to itinerary</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 water">
+          <article class="card eleven">
+            <img src="hi.jpg" alt="Hiking and Mountain Climbing">
+            <div class="card-body">
+              <h3>Hiking and Mountain Climbing</h3>
+              <p>Enjoy breathtaking mountain views while exploring Lesotho's beautiful landscapes.</p>
+              <p class="sixteen">From M400 per person</p>
+              <button type="button" class="btn fourteen" data-name="Hiking and Mountain Climbing" data-price="200">Add to itinerary</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 heritage">
+          <article class="card eleven">
+            <img src="snow.jpg" alt="Skiing">
+            <div class="card-body">
+              <h3>Skiing</h3>
+              <p>Experience the excitement of skiing on the snowy slopes of the Maluti Mountains.</p>
+              <p class="sixteen">From M250 per person</p>
+              <button type="button" class="btn fourteen" data-name="Skiing" data-price="150">Add to itinerary</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 highlands">
+          <article class="card eleven">
+            <img src="swirl.jpg" alt="Boat Trips">
+            <div class="card-body">
+              <h3>Boat Trips</h3>
+              <p>Enjoy relaxing boat rides while taking in the beautiful scenery of Lesotho's mountain dams.</p>
+              <p class="sixteen">From M450 per person</p>
+              <button type="button" class="btn fourteen" data-name="Boat Trips" data-price="250">Add to itinerary</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 heritage">
+          <article class="card eleven">
+            <img src="bike.jpg" alt="Mountain Biking">
+            <div class="card-body">
+              <h3>Mountain Biking</h3>
+              <p>Enjoy exciting cycling trails, fresh mountain air, and amazing views as you explore Lesotho.</p>
+              <p class="sixteen">From M150 per person</p>
+              <button type="button" class="btn fourteen" data-name="Mountain Biking" data-price="150">Add to itinerary</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 highlands heritage">
+          <article class="card eleven">
+            <img src="matlo.jpg" alt="Cultural Experiences">
+            <div class="card-body">
+              <h3>Cultural Experiences</h3>
+              <p>Learn about Basotho traditions, food, music, clothing, and way of life.</p>
+              <p class="sixteen">From M200 per person</p>
+              <button type="button" class="btn fourteen" data-name="Cultural Experiences" data-price="200">Add to itinerary</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seventeen" aria-labelledby="itineraryHeading">
+      <p class="eight">Your selected places</p>
+      <h2 id="itineraryHeading">Trip itinerary</h2>
+
+      <div class="table-responsive">
+        <table class="table table-striped nineteen">
+          <thead>
+            <tr>
+              <th>Experience</th>
+              <th>Price</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="cartTable">
+            <tr>
+              <td colspan="3" class="text-center">Your itinerary is empty.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p id="totalPrice" class="twenty">Total: M0</p>
+
+      <button type="button" class="btn btn-outline-danger btn-sm" id="clearButton">
+        Clear itinerary
+      </button>
+      <button type="button" class="btn fourteen btn-sm ms-2" id="continueButton">
+        Continue to contact
+      </button>
+
+      <p id="message" class="mt-3 mb-0" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Explore Lesotho with Guidance.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
